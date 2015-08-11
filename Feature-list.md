@@ -11,3 +11,6 @@ This app is a tool for a small hotel that helps the manager keep track of booked
 ### Tech (all tools and tricks we want to use)
 * [Ember] (http://emberjs.com/)
 * [Handlebars] (http://handlebarsjs.com/)
+* [Sass] (http://sass-lang.com/)
+* Mobile first development
+
