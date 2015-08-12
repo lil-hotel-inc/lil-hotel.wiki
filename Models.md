@@ -21,5 +21,5 @@
 * **telephone**: string
 * **email**: string
 * **comments**: string
-* **previuosRooms**: [Room]
+* **previousRooms**: [Room]
 
