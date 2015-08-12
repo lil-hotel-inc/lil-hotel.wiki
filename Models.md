@@ -22,4 +22,3 @@
 * **email**: string
 * **comments**: string
 * **previousRooms**: [Room]
-
